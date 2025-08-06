@@ -31,7 +31,7 @@ class _Onboarding1State extends State<Onboarding1> {
             left: 0, // Remove the left positioning
             right: 0, // Add right positioning
             child: Center( // Wrap with Center widget
-              child: Image.asset("assets/images/onboard1.png"),
+              child: Image.asset("assets/images/Onboard1.png"),
             ),
           ),
           Positioned(
@@ -40,7 +40,7 @@ class _Onboarding1State extends State<Onboarding1> {
             child: SizedBox(
               width: 0.7913486005089059 * mediaQW,
               child: Text(
-                "Easily Find Your Medications",
+                "Easily Find Medications",
                 style: const TextStyle(
                   color: Color(0xff000000),
                   fontWeight: FontWeight.w900,

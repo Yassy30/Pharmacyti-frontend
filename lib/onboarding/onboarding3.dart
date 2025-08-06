@@ -31,7 +31,7 @@ class _Onboarding3State extends State<Onboarding3> {
             left: 0, // Remove the left positioning
             right: 0,
             child: Center( // Wrap with Center widget
-              child: Image.asset("assets/images/onboard3.png"),
+              child: Image.asset("assets/images/Onboard3.png"),
             ),        
             ),
           Positioned(

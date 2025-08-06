@@ -43,7 +43,7 @@ class Profile extends StatelessWidget {
                         children: [
                           // Pharmacy Logo
                           Image.asset(
-                            'images/pharmacy_logo.png',
+                            'assets/images/pharmacy_logo.png',
                             width: 70,
                             height: 70,
                             errorBuilder: (context, error, stackTrace) {
